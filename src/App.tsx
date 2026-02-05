@@ -1,4 +1,4 @@
-import { GeminiApp } from './gemini-ui/GeminiApp';
+import GeminiApp from './gemini-ui/App';
 
 function App() {
   return <GeminiApp />;
